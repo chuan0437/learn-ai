@@ -169,13 +169,15 @@ from operator import truediv
 # for i in range(1,1000,5):
 #     total+=i
 # print(total)
-list=[1,2,34,4,5,6,7,8]
-print(type(list))
-print(list)
-print(list[-5])
-list[5]="123"
-print(list)
-del list[0]
-print(list)
-for item in list:
-    print(item)
+# list=[1,2,34,4,5,6,7,8]
+# print(type(list))
+# print(list)
+# print(list[-5])
+# list[5]="123"
+# print(list)
+# del list[0]
+# print(list)
+# for item in list:
+#     print(item)
+print("我的第一次自主提交")
+print("提交人：川")
