@@ -1,0 +1,7 @@
+# 学习仓库
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.env
