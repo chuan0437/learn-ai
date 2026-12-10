@@ -1,6 +1,8 @@
 # 这是一个示例 Python 脚本。
 from email import message
+from itertools import count
 from operator import truediv
+from unittest import case
 
 # 按 Shift+F10 执行或将其替换为您的代码。
 # 按 双击 Shift 在所有地方搜索类、文件、工具窗口、操作和设置。
@@ -178,6 +180,378 @@ from operator import truediv
 # del list[0]
 # print(list)
 # for item in list:
-#     print(item)
-print("我的第一次自主提交")
-print("提交人：川")
+# #     print(item)
+# print("我的第一次自主提交")
+# print("提交人：川")
+# num_list=[]
+# for i in range(1,21):
+#     num_list.append(i**2)
+# print(num_list)
+# num_list={i**2 for i in range(1,21)}
+# print(num_list)
+# list1=["m","a","v"]
+# list2=["x","c","z"]
+# list3=["q","w","e"]
+# new_list=sorted(set(list1+list2+list3))
+# print(new_list)
+# list1=[11,2,31,4,-5,15,17,-28,49,10,-11,16,54,-14,36,-16,87,-39]
+# new_list=[]
+# for i in list1:
+#     if i>0:
+#         new_list.append(i)
+# # print(new_list)
+# list1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+#          21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+# new_list=[]
+# for i in list1:
+#     if i%3==0 or i%5==0:
+#         new_list.append(i**2)
+# # print(new_list)
+# s="Hello-World-mydear"
+# index=s.find("H")
+# print(index)
+# c=s.count("H")
+# print(c)
+# su=s.upper()
+# print(su)
+# cu=s.lower()
+# print(cu)
+# v=s.split()
+# print(v)
+# sr=s.replace("llo","eet")
+# print(sr)
+# print(s.startswith("eet"))
+# print(s.endswith("eet"))
+# # print(s)
+# ad=input("请输入你的邮箱:")
+# if ad.count("@")>=1 and ad.count(".")>=1:
+#     print("输入格式正确")
+# else:
+# #     print("输入格式错误")
+# ad=input("请输入你的邮箱:")
+# if ad.count("@")==1 and (".") in ad:
+# #     print("输入格式正确")
+# # else:
+#     print("输入格式错误")
+# t1=(28,12,45,67,31,4,5,6,5,332)
+# t2=[1,2,3,4,5,6,7,7,7,8]
+# print(t1)
+# print(type(t1))
+# print(type(t2))
+# print(t1[-3])
+# print(t2[-3])
+# print(t1[0:4:1])
+# print(t1.count(12))
+# print(t1.index(45))
+# t3=(12,)
+# print(type(t3))
+# print(t3[:])
+# t1=(2,1,3,4,5)
+# t2=12,13,45,677,88,64,4
+# print(t1,t2)
+# a,b,c,d,e=t1
+# print(a,b,c,d,e)
+# q,*w,e=t1
+# print(*w)
+# print(q,e)
+# *th,last2,last1=t2
+# print(*th)
+# print(last2)
+# print(last1)
+# a=10
+# b=20
+# a,b=b,a
+# # t1=(a,b)
+# # print(t1)
+# a=100
+# b=200
+# # # c=300
+# # # a,b,c=c,a,b
+# # # print(a,b,c)
+# dict={"zhangsan":670,"lisi":540}
+# print(dict)
+# print(type(dict))
+# dict["zhangsan"]=890
+# print(dict)
+# dict["wangwu"]=908
+# print(dict)
+# del dict["wangwu"]
+# print(dict)
+# print(dict["zhangsan"])
+# print(dict.keys())
+# print(dict.values())
+# print(dict.items())
+# # s=dict.pop("zhangsan")
+# # print(s)
+# # print(dict)
+# # for i in dict.keys():
+# #     print(f"{i}:{dict[i]}")
+# # for k,v in dict.items():
+# #     print(f"{k}:{v}")
+# shopping_cart={}
+# print("欢迎使用购物车系统")
+# menu="""""
+# ######################购物车系统##############
+# #                    1添加购物车             #
+# #                    2修改购物车             #
+# #                    3删除购物车             #
+# #                    4查询购物车             #
+# #                    5退出购物车             #
+# #############################################
+# """
+# while True:
+#     print(menu)
+#     choice=input("请选择你的操作(1-5):")
+#     match choice:
+#         case "1":
+#             name=input("请输入商品名称")
+#             price=float(input("请输入商品价格"))
+#             num=int(input("请输入商品数量"))
+#             if name in shopping_cart:
+#             print("商品已经存在，请重新选择")
+#             else:
+#                 shopping_cart[name]= {"price":price,"num":num}
+#                 print("商品添加完毕")
+#         case "2":
+#             name = input("请输入修改商品名称")
+#             price = float(input("请输入商品价格"))
+#             num = int(input("请输入最新商品数量"))
+#             if name not in shopping_cart:
+#                 print("商品不存在，请重新选择")
+#             else:
+#                 shopping_cart[name] = {"price": price, "num": num}
+#                 print("商品修改完毕")
+#         case "3":
+#             name = input("请输入删除商品名称")
+#             if name in shopping_cart:
+#                 del shopping_cart[name]
+#                 print("商品删除完毕")
+#             else:
+#                 print("改商品不存在，请重新输入")
+#         case "4":
+#         for name in shopping_cart.keys():
+#             shopping_cart[name] = shopping_cart[name]
+# #             print(f"商品名称{name},商品价格{price},商品数量{num}")
+# #     case "5":
+# #         print("byebye")
+# #         break
+# #     case _:
+# #         print("非法操作不支持！")
+# shopping_cart = {}
+#
+# menu = """
+# ######################购物车系统##############
+# #                    1添加购物车             #
+# #                    2修改购物车             #
+# #                    3删除购物车             #
+# #                    4查询购物车             #
+# #                    5退出购物车             #
+# #############################################
+# """
+#
+# print("欢迎使用购物车系统")
+#
+# while True:
+#     print(menu)
+#     choice = input("请选择你的操作(1-5):")
+#
+#     match choice:
+#         case "1":
+#             name = input("请输入商品名称")
+#             price = float(input("请输入商品价格"))
+#             num = int(input("请输入商品数量"))
+#             if name in shopping_cart:
+#                 print("商品已经存在，请重新选择")
+#             else:
+#                 shopping_cart[name] = {"price": price, "num": num}
+#                 print("商品添加完毕")
+#
+#         case "2":
+#             name = input("请输入修改商品名称")
+#             price = float(input("请输入商品价格"))
+#             num = int(input("请输入最新商品数量"))
+#             if name not in shopping_cart:
+#                 print("商品不存在，请重新选择")
+#                 continue
+#             else:
+#                 shopping_cart[name] = {"price": price, "num": num}
+#                 print("商品修改完毕")
+#
+#         case "3":
+#             name = input("请输入删除商品名称")
+#             if name in shopping_cart:
+#                 del shopping_cart[name]
+#                 print("商品删除完毕")
+#             else:
+#                 print("该商品不存在，请重新输入")
+#
+#         case "4":
+#             if not shopping_cart:
+#                 print("购物车是空的")
+#             else:
+#                 for name, info in shopping_cart.items():
+#                     print(f"商品名称{name}，商品价格{info['price']}，"
+#                           f"商品数量{info['num']}")
+#
+#         case "5":
+#             print("byebye")
+#             break
+#
+# #         case _:
+# #             print("非法操作不支持！")
+# stu_system={}
+# menu="""
+# #1:添加学生信息#
+# #2:修改学生信息#
+# #3:删除学生信息#
+# #4:查询学生信息#
+# #5:列出所有学生#
+# #6:统计成绩#
+# #7:退出系统#
+# """
+# print("欢迎使用学生系统")
+# while True:
+#     print(menu)
+#     choice=("请选择你的操作1-7")
+#     match choice:
+#         case "1":
+#           name = input("请输入学生姓名")
+#           cn_grade = float(input("请输入语文成绩"))
+#           ma_grade = float(input("请输入数学成绩"))
+#           eng_grade = float(input("请输入英语成绩"))
+#           if name in stu_system:
+#             print("学生已添加，不能重复添加")
+#           else:
+#             stu_system[name] = cn_grade, ma_grade, eng_grade
+#             print("恭喜你，录入成功")
+#         case "2":
+#             cn_grade = float(input("请输入语文成绩"))
+#             ma_grade = float(input("请输入数学成绩"))
+#             eng_grade = float(input("请输入英语成绩"))
+#             if name in stu_system:
+#               stu_system[name]=cn_grade, ma_grade, eng_grade
+#
+#
+#             print("学生不存在，请重新输入")
+#         case "3":
+#             name=input("请输入你要删除的学生姓名")
+#             if name in stu_system:
+#                 del stu_system[name]
+#             else:
+#                 print("该学生不存在,请重新输入")
+#                 continue
+#         case "4":
+#             name = input("请输入你要查询的学生姓名")
+#             if name in stu_system:
+#                 g = stu_system[name]
+#                 print(f"{name}：语文{g[0]}，数学{g[1]}，英语{g[2]}，总分{sum(g)}")
+#             else:
+#                 print("该学生不存在，请重新输入")
+#         case "5":
+#             if not stu_system:
+#                 print("暂无学生信息")
+#             else:
+#                 for name, g in stu_system.items():
+#                     print(f"{name}：语文{g[0]}，数学{g[1]}，英语{g[2]}，总分{sum(g)}")
+#         case "6":
+#             if not stu_system:
+#                 print("暂无学生信息，无法统计")
+#             else:
+#                 n = len(stu_system)
+#                 print(f"学生人数：{n}")
+#                 print(f"语文平均分：{sum(g[0] for g in stu_system.values()) / n:.2f}")
+#                 print(f"数学平均分：{sum(g[1] for g in stu_system.values()) / n:.2f}")
+#                 print(f"英语平均分：{sum(g[2] for g in stu_system.values()) / n:.2f}")
+# #
+# #         case "7":
+# #             print("退出系统，再见")
+# #             break
+# #
+# #         case _:
+# #             print("非法操作，请重新输入")
+# stu_system = {}
+#
+# menu = """
+# #1:添加学生信息#
+# #2:修改学生信息#
+# #3:删除学生信息#
+# #4:查询学生信息#
+# #5:列出所有学生#
+# #6:统计成绩#
+# #7:退出系统#
+# """
+#
+# print("欢迎使用学生系统")
+#
+# while True:
+#     print(menu)
+#     choice = input("请选择你的操作(1-7)：")
+#
+#     match choice:
+#         case "1":
+#             name = input("请输入学生姓名：")
+#             if name in stu_system:
+#                 print("该学生已存在，不能重复添加")
+#                 continue
+#             cn_grade = float(input("请输入语文成绩："))
+#             ma_grade = float(input("请输入数学成绩："))
+#             eng_grade = float(input("请输入英语成绩："))
+#             stu_system[name] = [cn_grade, ma_grade, eng_grade]
+#             print("恭喜你，录入成功")
+#
+#         case "2":
+#             name = input("请输入要修改的学生姓名：")
+#             if name not in stu_system:
+#                 print("该学生不存在，请重新输入")
+#                 continue
+#             cn_grade = float(input("请输入修改后的语文成绩："))
+#             ma_grade = float(input("请输入修改后的数学成绩："))
+#             eng_grade = float(input("请输入修改后的英语成绩："))
+#             stu_system[name] = [cn_grade, ma_grade, eng_grade]
+#             print("修改成功")
+#
+#         case "3":
+#             name = input("请输入要删除的学生姓名：")
+#             if name in stu_system:
+#                 del stu_system[name]
+#                 print("删除成功")
+#             else:
+#                 print("该学生不存在，请重新输入")
+#
+#         case "4":
+#             name = input("请输入要查询的学生姓名：")
+#             if name in stu_system:
+#                 g = stu_system[name]
+#                 print(f"{name}：语文{g[0]:g}，数学{g[1]:g}，英语{g[2]:g}，总分{sum(g):g}")
+#             else:
+#                 print("该学生不存在，请重新输入")
+#
+#         case "5":
+#             if not stu_system:
+#                 print("暂无学生信息")
+#             else:
+#                 for name, g in stu_system.items():
+#                     print(f"{name}：语文{g[0]:g}，数学{g[1]:g}，英语{g[2]:g}，总分{sum(g):g}")
+#
+#         case "6":
+#             if not stu_system:
+#                 print("暂无学生信息，无法统计")
+#             else:
+#                 n = len(stu_system)
+#                 print(f"学生人数：{n}")
+#                 print(f"语文平均分：{sum(g[0] for g in stu_system.values()) / n:.2f}")
+#                 print(f"数学平均分：{sum(g[1] for g in stu_system.values()) / n:.2f}")
+#                 print(f"英语平均分：{sum(g[2] for g in stu_system.values()) / n:.2f}")
+#                 best = max(stu_system.items(), key=lambda kv: sum(kv[1]))
+#                 print(f"总分最高：{best[0]}，共 {sum(best[1]):g} 分")
+#
+#         case "7":
+#             print("退出系统，再见")
+#             break
+#
+#         case _:
+#             print("非法操作，请重新输入")
+
+
+
+
